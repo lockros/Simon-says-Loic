@@ -105,11 +105,7 @@ LED sequence: R
 
 *Note: The LED sequences and player inputs shown above are examples. The actual sequences are randomly generated each time.*
 
-## Program Design
-
-The program is organized into several functions, with each function responsible for a specific part of the game.
-
-## Program Design
+##Program design
 
 The code is organized into seven functions, each responsible for a specific part of the game.
 
@@ -122,3 +118,5 @@ The code is organized into seven functions, each responsible for a specific part
 | `playerMove()` | Compares the player's inputs with the stored sequence. Advances the level if correct or ends the game if incorrect. |
 | `displayseq()` | Displays the current level and LED sequence in the Serial Monitor and flashes the LEDs in the correct order. |
 | `nextLevel()` | Randomly generates the next sequence step by adding either `'L'` or `'R'` to the sequence. |
+
+##Images of circuit
