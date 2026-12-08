@@ -119,4 +119,4 @@ The code is organized into seven functions, each responsible for a specific part
 | `nextLevel()` | Randomly generates the next sequence step by adding either `'L'` or `'R'` to the sequence. |
 
 ## Image of circuit
-![Tinkercad Circuit Design](images/pictureoftinkercad.png)
+![Tinkercad Circuit Design](pictureoftinkercad.png)
