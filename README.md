@@ -1,5 +1,4 @@
 # Simon-says-Loic
-# Simon Says – Arduino Memory Game
 
 ## Project Overview
 
@@ -120,4 +119,4 @@ The code is organized into seven functions, each responsible for a specific part
 | `nextLevel()` | Randomly generates the next sequence step by adding either `'L'` or `'R'` to the sequence. |
 
 ## Image of circuit
-
+![Tinkercad Circuit Design](images/pictureoftinkercad.png)
