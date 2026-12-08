@@ -109,11 +109,16 @@ LED sequence: R
 
 The program is organized into several functions, with each function responsible for a specific part of the game.
 
-Function	Purpose
-setup()	Initializes the Arduino pins, starts the Serial Monitor at 9600 baud, and initializes the random number generator.
-loop()	Runs the main game repeatedly by displaying the sequence, checking the player's input, and generating the next sequence step.
-playSound(int soundID)	Plays different sound effects depending on the game event, including button presses, correct answers, and game over.
-getUserInput()	Detects Left and Right button presses, lights up the corresponding LED, plays a sound, and enforces the 5-second timeout.
-playerMove()	Compares the player's inputs with the stored sequence. Advances the level if correct or ends the game if incorrect.
-displayseq()	Displays the current level and LED sequence in the Serial Monitor and flashes the LEDs in the correct order.
-nextLevel()	Randomly generates the next sequence step by adding either 'L' or 'R' to the sequence.
+## Program Design
+
+The code is organized into seven functions, each responsible for a specific part of the game.
+
+| Function | Purpose |
+| -------- | ------- |
+| `setup()` | Initializes the Arduino pins, starts the Serial Monitor at 9600 baud, and initializes the random number generator. |
+| `loop()` | Runs the main game repeatedly by displaying the sequence, checking the player's input, and generating the next sequence step. |
+| `playSound(int soundID)` | Plays different sound effects depending on the game event, including button presses, correct answers, and game over. |
+| `getUserInput()` | Detects Left and Right button presses, lights up the corresponding LED, plays a sound, and enforces the 5-second timeout. |
+| `playerMove()` | Compares the player's inputs with the stored sequence. Advances the level if correct or ends the game if incorrect. |
+| `displayseq()` | Displays the current level and LED sequence in the Serial Monitor and flashes the LEDs in the correct order. |
+| `nextLevel()` | Randomly generates the next sequence step by adding either `'L'` or `'R'` to the sequence. |
