@@ -120,3 +120,6 @@ The code is organized into seven functions, each responsible for a specific part
 
 ## Image of circuit
 ![Tinkercad Image](picture%20of%20tinkercad.png)
+
+## Image of hardware
+![IMG_9623](IMG_9623.jpeg)
